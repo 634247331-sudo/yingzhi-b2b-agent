@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#165dff" />
+  <meta name="description" content="盈志电商B2B服务器：1688、抖音、小红书、微信视频号的一体化智能获客运营系统。" />
+  <title>盈志电商B2B服务器｜AI智能体系统</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">盈</div>
+        <div>
+          <h1>盈志电商<br>B2B服务器</h1>
+          <p>AI智能获客运营系统</p>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="主导航">
+        <button class="nav-item active" data-page="dashboard">总览看板</button>
+        <button class="nav-item" data-page="agent">AI智能体</button>
+        <button class="nav-item" data-page="platforms">四平台作战</button>
+        <button class="nav-item" data-page="content">内容工厂</button>
+        <button class="nav-item" data-page="script">脚本生成</button>
+        <button class="nav-item" data-page="service">客服转化</button>
+        <button class="nav-item" data-page="data">数据复盘</button>
+        <button class="nav-item" data-page="plan">30天计划</button>
+        <button class="nav-item" data-page="deploy">部署说明</button>
+      </nav>
+
+      <div class="sidebar-tip">
+        <strong>团队每日原则</strong>
+        <span>客户问什么，系统沉淀什么；哪条内容有咨询，就复制哪条内容。</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-only" id="openMenu" aria-label="打开菜单">☰</button>
+        <div>
+          <p class="eyebrow">YINGZHI B2B AI AGENT</p>
+          <h2 id="pageTitle">总览看板</h2>
+        </div>
+        <div class="top-actions">
+          <button class="btn ghost" id="installBtn" hidden>安装到桌面</button>
+          <button class="btn ghost" data-page-jump="agent">打开智能体</button>
+          <button class="btn primary" id="saveSnapshot">保存数据</button>
+        </div>
+      </header>
+
+      <section class="page active" id="dashboard">
+        <div class="hero card">
+          <div>
+            <span class="tag">可部署 · PWA · GitHub Pages · AI Agent</span>
+            <h2>把盈志的线上获客动作，变成团队每天能直接执行的智能系统。</h2>
+            <p>抖音负责让客户看到，小红书负责让客户搜到，微信视频号负责让客户相信，1688负责承接询盘和订单。</p>
+            <div class="hero-actions">
+              <button class="btn primary" data-page-jump="agent">开始用AI智能体</button>
+              <button class="btn ghost" data-page-jump="content">进入内容工厂</button>
+            </div>
+          </div>
+          <div class="hero-panel">
+            <b>今天只盯4件事</b>
+            <span>发内容</span>
+            <span>回客户</span>
+            <span>记数据</span>
+            <span>做复盘</span>
+          </div>
+        </div>
+
+        <div class="metrics-grid">
+          <article class="metric card">
+            <span>每日内容产出</span>
+            <b>4条</b>
+            <em>抖音2条 / 小红书1篇 / 视频号1条</em>
+          </article>
+          <article class="metric card">
+            <span>前期主攻品类</span>
+            <b>标签</b>
+            <em>不干胶 / 条码 / UL / PET</em>
+          </article>
+          <article class="metric card">
+            <span>核心判断指标</span>
+            <b>咨询量</b>
+            <em>播放量不是第一指标</em>
+          </article>
+          <article class="metric card">
+            <span>内容生产方式</span>
+            <b>AI+真厂</b>
+            <em>AI讲解，真实素材证明</em>
+          </article>
+        </div>
+
+        <div class="grid-2">
+          <section class="card">
+            <div class="section-head">
+              <div>
+                <h3>今日执行清单</h3>
+                <p>勾选状态会保存在本机浏览器。</p>
+              </div>
+              <button class="btn small ghost" id="resetChecklist">重置</button>
+            </div>
+            <div id="dailyChecklist" class="checklist"></div>
+          </section>
+
+          <section class="card">
+            <h3>服务器运行链路</h3>
+            <p class="muted">团队所有动作都围绕这条链路，不要做无转化内容。</p>
+            <div class="flow-list">
+              <div><b>1 客户问题</b><span>评论、私信、1688询盘</span></div>
+              <div><b>2 AI生成</b><span>选题、脚本、标题、话术</span></div>
+              <div><b>3 真实素材</b><span>机器、产品、发货、打样</span></div>
+              <div><b>4 平台发布</b><span>抖音、小红书、视频号</span></div>
+              <div><b>5 询盘成交</b><span>1688/微信、报价、打样、订单</span></div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="page" id="agent">
+        <div class="grid-2 wide-left">
+          <section class="card">
+            <div class="section-head">
+              <div>
+                <h3>盈志AI智能体</h3>
+                <p>可以生成选题、短视频脚本、小红书笔记、客服话术、1688标题、周复盘。</p>
+              </div>
+              <button class="btn small ghost" id="openSettings">AI设置</button>
+            </div>
+
+            <div class="form-grid">
+              <label>
+                任务类型
+                <select id="agentTask">
+                  <option value="daily">生成今日运营任务</option>
+                  <option value="topics">生成标签类选题</option>
+                  <option value="douyin">生成抖音短视频脚本</option>
+                  <option value="xiaohongshu">生成小红书笔记</option>
+                  <option value="shipinhao">生成视频号旁白</option>
+                  <option value="1688">优化1688产品标题/详情</option>
+                  <option value="service">生成客服成交话术</option>
+                  <option value="review">生成数据复盘建议</option>
+                </select>
+              </label>
+              <label>
+                产品方向
+                <select id="agentProduct">
+                  <option>不干胶标签</option>
+                  <option>条码标签</option>
+                  <option>UL标签</option>
+                  <option>PET标签</option>
+                  <option>说明书印刷</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="block-label">
+              输入客户问题/运营需求/数据
+              <textarea id="agentInput" rows="9" placeholder="例：客户问标签为什么会翘边，帮我生成抖音脚本、小红书标题和客服回复。"></textarea>
+            </label>
+
+            <div class="button-row">
+              <button class="btn primary" id="runAgent">运行智能体</button>
+              <button class="btn ghost" id="copyAgentOutput">复制结果</button>
+              <button class="btn ghost" id="saveAgentOutput">存为知识记录</button>
+            </div>
+
+            <p class="hint">没有配置API Key时，系统会使用本地规则智能体；配置OpenAI兼容接口后，会调用真实AI模型。</p>
+          </section>
+
+          <section class="card">
+            <h3>智能体输出</h3>
+            <pre class="output" id="agentOutput">等待输入任务。</pre>
+          </section>
+        </div>
+
+        <section class="card">
+          <h3>知识记录</h3>
+          <p class="muted">把常用输出沉淀下来，方便团队复用。</p>
+          <div id="memoryList" class="memory-list"></div>
+        </section>
+      </section>
+
+      <section class="page" id="platforms">
+        <div class="platform-grid">
+          <article class="platform-card card p1688">
+            <span class="platform-label">1688</span>
+            <h3>货架承接平台</h3>
+            <p>放产品、接询盘、做报价，核心是让客户能搜到、看了相信、愿意询盘。</p>
+            <ul>
+              <li>每天优化1个标题或详情模块。</li>
+              <li>产品页写清材质、工艺、行业、打样流程。</li>
+              <li>主推不干胶、条码、UL、PET标签。</li>
+            </ul>
+          </article>
+          <article class="platform-card card douyin">
+            <span class="platform-label">抖音</span>
+            <h3>自然流获客平台</h3>
+            <p>不讲公司简介，讲客户问题。用短视频拿精准私信。</p>
+            <ul>
+              <li>每天2条：问题型 + 工厂展示型。</li>
+              <li>开头3秒直接讲痛点。</li>
+              <li>结尾引导发尺寸、数量、使用场景。</li>
+            </ul>
+          </article>
+          <article class="platform-card card xhs">
+            <span class="platform-label">小红书</span>
+            <h3>搜索获客平台</h3>
+            <p>内容要像客户会搜索的问题，持续沉淀关键词流量。</p>
+            <ul>
+              <li>每天1篇图文或短视频。</li>
+              <li>标题包含标签定制、条码标签、UL标签等词。</li>
+              <li>结构：问题、原因、解决、咨询引导。</li>
+            </ul>
+          </article>
+          <article class="platform-card card wx">
+            <span class="platform-label">视频号</span>
+            <h3>信任沉淀平台</h3>
+            <p>让客户看到真实工厂、真实订单、真实交付。</p>
+            <ul>
+              <li>每天1条工厂真实内容。</li>
+              <li>少一点营销，多一点现场。</li>
+              <li>说清楚今天做什么订单，客户要求什么。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="content">
+        <div class="grid-2">
+          <section class="card">
+            <div class="section-head">
+              <div>
+                <h3>选题库</h3>
+                <p>新增、复制、删除选题；可一键带入脚本生成器。</p>
+              </div>
+              <button class="btn small ghost" id="resetTopics">恢复默认</button>
+            </div>
+            <div class="inline-form">
+              <input id="topicInput" placeholder="新增选题：例，标签为什么贴两天就掉？" />
+              <select id="topicType">
+                <option>痛点类</option>
+                <option>专业类</option>
+                <option>案例类</option>
+                <option>工厂类</option>
+              </select>
+              <button class="btn primary" id="addTopic">新增</button>
+            </div>
+            <div id="topicList" class="topic-list"></div>
+          </section>
+
+          <section class="card">
+            <h3>素材库标准</h3>
+            <p class="muted">素材不用每天想剧情，只要按分类持续积累。</p>
+            <table>
+              <thead><tr><th>素材</th><th>建议数量/周</th><th>用途</th></tr></thead>
+              <tbody>
+                <tr><td>印刷机运行</td><td>10条</td><td>证明生产能力</td></tr>
+                <tr><td>标签成品近景</td><td>20条</td><td>产品展示、1688详情</td></tr>
+                <tr><td>工人操作</td><td>10条</td><td>证明真实工厂</td></tr>
+                <tr><td>包装发货</td><td>10条</td><td>增强交付信任</td></tr>
+                <tr><td>材质对比</td><td>10条</td><td>科普、避坑内容</td></tr>
+                <tr><td>打样过程</td><td>5条</td><td>促成打样</td></tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+      </section>
+
+      <section class="page" id="script">
+        <div class="grid-2 wide-left">
+          <section class="card">
+            <h3>脚本生成器</h3>
+            <div class="form-grid">
+              <label>平台
+                <select id="scriptPlatform"><option>抖音</option><option>小红书</option><option>微信视频号</option><option>1688</option></select>
+              </label>
+              <label>内容类型
+                <select id="scriptType"><option>痛点类</option><option>专业类</option><option>案例类</option><option>工厂类</option></select>
+              </label>
+              <label>产品
+                <select id="scriptProduct"><option>不干胶标签</option><option>条码标签</option><option>UL标签</option><option>PET标签</option><option>说明书印刷</option></select>
+              </label>
+              <label>客户场景
+                <select id="scriptScene"><option>电子电器厂</option><option>家电品牌方</option><option>设备厂家</option><option>包装采购</option><option>出口产品客户</option></select>
+              </label>
+            </div>
+            <label class="block-label">主题/痛点
+              <input id="scriptTheme" placeholder="例：标签贴两天就掉" />
+            </label>
+            <div class="button-row">
+              <button class="btn primary" id="generateScript">生成脚本</button>
+              <button class="btn ghost" id="copyScript">复制脚本</button>
+            </div>
+          </section>
+          <section class="card">
+            <h3>输出脚本</h3>
+            <pre class="output" id="scriptOutput">等待生成。</pre>
+          </section>
+        </div>
+      </section>
+
+      <section class="page" id="service">
+        <div class="grid-2 wide-left">
+          <section class="card">
+            <h3>客服成交话术生成</h3>
+            <label class="block-label">客户原话
+              <textarea id="customerMessage" rows="8" placeholder="例：这个不干胶标签多少钱？能不能防水？"></textarea>
+            </label>
+            <div class="button-row">
+              <button class="btn primary" id="generateReply">生成回复</button>
+              <button class="btn ghost" id="copyReply">复制回复</button>
+            </div>
+          </section>
+          <section class="card">
+            <h3>回复建议</h3>
+            <pre class="output" id="replyOutput">等待输入客户消息。</pre>
+          </section>
+        </div>
+      </section>
+
+      <section class="page" id="data">
+        <div class="grid-2">
+          <section class="card">
+            <h3>新增数据记录</h3>
+            <div class="form-grid">
+              <label>日期<input id="dataDate" type="date" /></label>
+              <label>平台<select id="dataPlatform"><option>抖音</option><option>小红书</option><option>微信视频号</option><option>1688</option></select></label>
+              <label>内容标题<input id="dataTitle" /></label>
+              <label>播放/浏览<input id="dataViews" type="number" min="0" /></label>
+              <label>评论<input id="dataComments" type="number" min="0" /></label>
+              <label>私信<input id="dataMessages" type="number" min="0" /></label>
+              <label>加微信<input id="dataWechat" type="number" min="0" /></label>
+              <label>报价<input id="dataQuotes" type="number" min="0" /></label>
+              <label>成交<input id="dataDeals" type="number" min="0" /></label>
+              <label>备注<input id="dataNote" /></label>
+            </div>
+            <div class="button-row">
+              <button class="btn primary" id="addData">新增记录</button>
+              <button class="btn ghost" id="exportData">导出CSV</button>
+              <button class="btn danger" id="clearData">清空</button>
+            </div>
+          </section>
+          <section class="card">
+            <h3>智能判断规则</h3>
+            <ul class="plain-list">
+              <li>播放高没人咨询：内容不精准，换痛点。</li>
+              <li>播放低有人咨询：内容精准，继续拍。</li>
+              <li>有评论问价格：做同类内容。</li>
+              <li>有加微信：记录来源，复制视频结构。</li>
+              <li>有成交：后续可小额投流。</li>
+            </ul>
+            <div class="stats" id="statsBox">暂无数据。</div>
+          </section>
+        </div>
+        <section class="card">
+          <h3>数据表</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>日期</th><th>平台</th><th>标题</th><th>浏览</th><th>评论</th><th>私信</th><th>微信</th><th>报价</th><th>成交</th><th>备注</th><th></th></tr></thead>
+              <tbody id="dataRows"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section class="page" id="plan">
+        <section class="card">
+          <h3>30天执行计划</h3>
+          <p class="muted">前30天不追求完美，先把自然流、客服承接、数据复盘跑通。</p>
+          <div class="plan-grid" id="planGrid"></div>
+        </section>
+      </section>
+
+      <section class="page" id="deploy">
+        <div class="grid-2">
+          <section class="card">
+            <h3>GitHub Pages部署步骤</h3>
+            <ol class="steps">
+              <li>在GitHub新建仓库，例如 <code>yingzhi-b2b-agent</code>。</li>
+              <li>把本整站压缩包解压后的全部文件上传到仓库根目录。</li>
+              <li>进入仓库 <code>Settings → Pages</code>。</li>
+              <li>Build and deployment 的 Source 选择 <code>GitHub Actions</code>。</li>
+              <li>推送到 <code>main</code> 分支后，Actions会自动部署。</li>
+              <li>部署成功后，打开 Pages 给出的链接即可使用。</li>
+            </ol>
+          </section>
+          <section class="card">
+            <h3>PWA使用方式</h3>
+            <p class="muted">部署到HTTPS后，浏览器会支持安装到桌面/手机主屏。离线时仍可打开基础页面和本地数据。</p>
+            <ul class="plain-list">
+              <li>Chrome/Edge：地址栏右侧点击安装。</li>
+              <li>手机浏览器：分享菜单 → 添加到主屏幕。</li>
+              <li>数据默认保存在当前设备浏览器本地。</li>
+            </ul>
+          </section>
+        </div>
+        <section class="card warning-card">
+          <h3>AI Key安全提醒</h3>
+          <p>GitHub Pages是纯前端静态站。如果在网页里填写API Key，Key会保存在当前浏览器，并会从浏览器直接请求AI接口。适合内部测试，不适合公开给大量人员使用。正式生产建议增加一个后端代理/Serverless函数统一保管Key。</p>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="settingsDialog" class="modal">
+    <form method="dialog" class="modal-card">
+      <div class="section-head">
+        <div>
+          <h3>AI接口设置</h3>
+          <p>不填也能用本地规则智能体；填写后可调用OpenAI兼容接口。</p>
+        </div>
+        <button class="icon-btn" value="cancel">×</button>
+      </div>
+      <label>API地址
+        <input id="apiBase" placeholder="https://api.openai.com/v1/chat/completions" />
+      </label>
+      <label>模型名称
+        <input id="apiModel" placeholder="gpt-4o-mini / gpt-5.5-thinking / 你的模型名" />
+      </label>
+      <label>API Key
+        <input id="apiKey" type="password" placeholder="仅保存在当前浏览器localStorage" />
+      </label>
+      <div class="button-row">
+        <button class="btn primary" id="saveSettings" value="default">保存设置</button>
+        <button class="btn ghost" id="clearSettings" value="default">清除设置</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
